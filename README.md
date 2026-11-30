@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Closegamer: small sharp tools for AI agents, Windows and the web" width="100%">
+  <img src="assets/hero.svg" alt="Closegamer: interesting tools for AI agents, Windows and the web" width="100%">
 </p>
 
 ## Hi, I'm Closegamer
 
-I build small, sharp tools: local-first AI utilities, OpenCode plugins and desktop experiments for Windows, macOS and Linux. Most of my work starts with a problem I want solved that day, and stays small enough to understand.
+I build sharp, interesting tools: local-first AI utilities, OpenCode plugins and desktop experiments for Windows, macOS and Linux. Most of my work starts with a problem I want solved that day, and stays simple enough to understand.
 
 ## Featured work
 
@@ -39,4 +39,4 @@ TypeScript · JavaScript · PHP · Python · CUDA · Electron · OpenCode
 2. Computer vision on the desktop: head pose, tracking and hands-free control.
 3. Small desktop toys that make a computer feel less boring.
 
-<p align="center"><sub>Always building something small. Open an issue on any repo if you want to talk about it.</sub></p>
+<p align="center"><sub>Always building something interesting. Open an issue on any repo if you want to talk about it.</sub></p>
