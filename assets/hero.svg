@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Closegamer: small sharp tools for AI agents, Windows and the web">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#131A33"/>
+    </linearGradient>
+    <radialGradient id="violet" cx="0" cy="0" r="1" gradientTransform="translate(1010 30) rotate(135) scale(430 330)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyan" cx="0" cy="0" r="1" gradientTransform="translate(120 310) rotate(-45) scale(390 270)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#94A3B8" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="1010" cy="30" r="230" fill="url(#violet)"/>
+  <circle cx="120" cy="310" r="210" fill="url(#cyan)"/>
+
+  <text x="64" y="92" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="4">DEVELOPER / BUILDER</text>
+  <text x="60" y="168" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Closegamer</text>
+  <text x="64" y="212" fill="#A5B4FC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20">Small sharp tools for AI agents, Windows and the web.</text>
+  <text x="64" y="258" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">github.com/Closegamer</text>
+  <rect x="64" y="276" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+  <g>
+    <rect x="792" y="68" width="344" height="184" rx="14" fill="#0B1224" stroke="#2B3654"/>
+    <path d="M792 82C792 74.268 798.268 68 806 68H1122C1129.732 68 1136 74.268 1136 82V108H792V82Z" fill="#111A33"/>
+    <circle cx="816" cy="88" r="5" fill="#F87171"/>
+    <circle cx="833" cy="88" r="5" fill="#FBBF24"/>
+    <circle cx="850" cy="88" r="5" fill="#34D399"/>
+    <text x="816" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">
+      <tspan fill="#22D3EE">$ </tspan><tspan fill="#E2E8F0">whoami</tspan>
+    </text>
+    <text x="816" y="169" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#F8FAFC">closegamer</text>
+    <text x="816" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">
+      <tspan fill="#22D3EE">$ </tspan><tspan fill="#E2E8F0">ls ~/projects</tspan>
+    </text>
+    <text x="816" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#94A3B8">ai-tools/  windows/  web/</text>
+  </g>
+</svg>
