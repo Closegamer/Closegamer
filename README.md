@@ -21,7 +21,7 @@ Also worth a look: **[Guitar and Bass Remover](https://github.com/Closegamer/Gui
 
 ## Toolbox
 
-TypeScript · JavaScript · Python · CUDA · Electron · OpenCode
+TypeScript · JavaScript · PHP · Python · CUDA · Electron · OpenCode
 
 ## What I'm exploring
 
