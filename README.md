@@ -19,6 +19,16 @@ I build small, sharp tools: local-first AI utilities, OpenCode plugins and deskt
 
 Also worth a look: **[Guitar and Bass Remover](https://github.com/Closegamer/Guitar-and-Bass-Remover)** for practicing parts of real songs, **[btcpuzzle_snake_gpu](https://github.com/Closegamer/btcpuzzle_snake_gpu)** for CUDA brute force experiments, and **[sconvert](https://github.com/Closegamer/sconvert)** for small converters.
 
+## Moodle plugin forks
+
+GitHub hides forks from the profile, so here are the ones I keep:
+
+| Project | What it does | Upstream |
+| --- | --- | --- |
+| **[Essay (auto-grade)](https://github.com/Closegamer/moodle-qtype_essayautograde)** | Essay question type that grades itself, for Moodle 3.0 and newer. | `gbateson/moodle-qtype_essayautograde` |
+| **[Random Answers Selection](https://github.com/Closegamer/moodle-qtype_answersselect)** | Question type that shows a random subset of answers. | `rezeau/moodle-qtype_answersselect` |
+| **[Moodle](https://github.com/Closegamer/moodle)** | Full Moodle checkout, kept for testing the plugins above. | `moodle/moodle` |
+
 ## Toolbox
 
 TypeScript · JavaScript · PHP · Python · CUDA · Electron · OpenCode
