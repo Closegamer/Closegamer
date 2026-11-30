@@ -4,7 +4,7 @@
 
 ## Hi, I'm Closegamer
 
-I build small, sharp tools: local-first AI utilities, OpenCode plugins and Windows experiments. Most of my work starts with a problem I want solved that day, and stays small enough to understand.
+I build small, sharp tools: local-first AI utilities, OpenCode plugins and desktop experiments for Windows, macOS and Linux. Most of my work starts with a problem I want solved that day, and stays small enough to understand.
 
 ## Featured work
 
@@ -26,7 +26,7 @@ TypeScript · JavaScript · PHP · Python · CUDA · Electron · OpenCode
 ## What I'm exploring
 
 1. Local-first AI: privacy proxies, prompt tooling and agent plugins.
-2. Computer vision on Windows: head pose, tracking and hands-free control.
+2. Computer vision on the desktop: head pose, tracking and hands-free control.
 3. Small desktop toys that make a computer feel less boring.
 
 <p align="center"><sub>Always building something small. Open an issue on any repo if you want to talk about it.</sub></p>
